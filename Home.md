@@ -1,8 +1,10 @@
 # Steps to perform
 
-## JAR file upload
+## Before the competition starts
 - Admin creates teams and assigns them to competition.
 - Admin distributes the secret keys to teams
+
+## JAR file upload (at any time, JAR files overwrites old version)
 - Team upload JAR file, JAR file will be placed in /uploads named **TEAMNAME**.JAR
 - Check JAR file:
    - Check for packagename: nl.saxion.TEAMNAME (for example nl.saxion.ehi1vsa1)
